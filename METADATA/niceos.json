@@ -1,0 +1,106 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-config-tiny:perl-config-tiny:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "findutils",
+      "make",
+      "perl",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(File::Spec) >= 3.30",
+      "perl(File::Temp) >= 0.22",
+      "perl(Test::More) >= 1.001002",
+      "perl(UNIVERSAL::isa)",
+      "perl(strict)",
+      "perl(utf8)",
+      "perl(warnings)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Config-Tiny@2.30-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "247d9fe11be8a9585c9d6730b098ace7aeb2b7a832ae143bbd13c4f2de05ef3f",
+  "metadata_format": 2,
+  "package_dir": "perl-Config-Tiny",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Config-Tiny.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Config-Tiny-2.30.tgz",
+        "gost12": "633301a8e818bec0d3de5dab0a536e850f125eba05ac566a8938e21dee4ab7cf",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Config-Tiny-2.30.tgz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/Config/Config-Tiny-2.30.tgz",
+        "sha256": "b2f7345619b3b8e636dd39ea010731c9dc2bfb8f022bcbd86ae6ad17866e110d",
+        "size": 26973,
+        "token": "https://cpan.metacpan.org/modules/by-module/Config/Config-Tiny-2.30.tgz",
+        "wanted": "Config-Tiny-2.30.tgz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.30-1",
+    "gost12": "e13c1da0a70c491f95bd7b628f53e4f3c315e522b6fe7ce89ca50ef9cc4ad4eb",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Config-Tiny",
+    "preprocessed_sha256": "049bb021a31b3d96638a3a815015ed7e6f7613d576093e9e1056bd5be583117a",
+    "release": "1",
+    "sha256": "234ab0ae41d09e4f19af588627d6e0f144bcbe97e27d10cb5904b34c5d8ed121",
+    "summary": "Read and write .ini style configuration files",
+    "url": "https://metacpan.org/release/Config-Tiny",
+    "version": "2.30"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

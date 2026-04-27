@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Config-Tiny"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Config-Tiny",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Config-Tiny"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.30-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "234ab0ae41d09e4f19af588627d6e0f144bcbe97e27d10cb5904b34c5d8ed121"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "247d9fe11be8a9585c9d6730b098ace7aeb2b7a832ae143bbd13c4f2de05ef3f"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Config-Tiny@2.30-1",
+      "type": "library",
+      "version": "2.30-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b2f7345619b3b8e636dd39ea010731c9dc2bfb8f022bcbd86ae6ad17866e110d"
+        }
+      ],
+      "name": "Config-Tiny-2.30.tgz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/modules/by-module/Config/Config-Tiny-2.30.tgz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Config-Tiny-2.30.tgz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Config-Tiny"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Config-Tiny",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Config-Tiny"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.30-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "234ab0ae41d09e4f19af588627d6e0f144bcbe97e27d10cb5904b34c5d8ed121"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "247d9fe11be8a9585c9d6730b098ace7aeb2b7a832ae143bbd13c4f2de05ef3f"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Config-Tiny@2.30-1",
+      "type": "library",
+      "version": "2.30-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

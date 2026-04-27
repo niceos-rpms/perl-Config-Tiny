@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Config-Tiny-2.30.tgz",
+      "gost12": "633301a8e818bec0d3de5dab0a536e850f125eba05ac566a8938e21dee4ab7cf",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Config-Tiny-2.30.tgz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/Config/Config-Tiny-2.30.tgz",
+      "sha256": "b2f7345619b3b8e636dd39ea010731c9dc2bfb8f022bcbd86ae6ad17866e110d",
+      "size": 26973,
+      "token": "https://cpan.metacpan.org/modules/by-module/Config/Config-Tiny-2.30.tgz",
+      "wanted": "Config-Tiny-2.30.tgz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Config-Tiny",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.30-1",
+    "name": "perl-Config-Tiny",
+    "release": "1",
+    "version": "2.30"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Config-Tiny.spec",
+    "gost12": "e13c1da0a70c491f95bd7b628f53e4f3c315e522b6fe7ce89ca50ef9cc4ad4eb",
+    "preprocessed_sha256": "049bb021a31b3d96638a3a815015ed7e6f7613d576093e9e1056bd5be583117a",
+    "sha256": "234ab0ae41d09e4f19af588627d6e0f144bcbe97e27d10cb5904b34c5d8ed121"
+  }
+}
